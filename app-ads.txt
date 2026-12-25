@@ -1,0 +1,4 @@
+# Paste your app-ads.txt record from AdMob below.
+# Example format:
+# google.com, pub-YOUR_PUBLISHER_ID, DIRECT, f08c47fec0942fa0
+google.com, pub-5293712993978767, DIRECT, f08c47fec0942fa0
