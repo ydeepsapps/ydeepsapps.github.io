@@ -1,13 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Notes and Reminders</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Math Drills is an Android app that helps children practice addition, subtraction, multiplication, and division.">
+    <title>Math Drills</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: "Open Sans", "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #2D2A5A; background: #F6F3FF; }
+        header { padding: 48px 20px; text-align: center; color: #FFFFFF; background: linear-gradient(90deg, #6D28D9, #C2257A); }
+        header svg { width: 112px; height: 112px; border-radius: 24px; }
+        h1 { margin: 12px 0 4px; font-size: 2.5rem; line-height: 1.2; }
+        header p { max-width: 560px; margin: 0 auto; font-size: 1.15rem; }
+        main { max-width: 960px; margin: 0 auto; padding: 32px 20px; }
+        h2 { text-align: center; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+        .card { padding: 16px 20px; background: #FFFFFF; border: 3px solid #C4B5FD; border-radius: 22px; }
+        .card h3 { margin: 0 0 4px; color: #6D28D9; }
+        .card p { margin: 0; }
+        .parents { margin-top: 32px; }
+        .parents h2 { margin: 0 0 8px; }
+        .parents ul { margin: 0; padding-left: 20px; }
+        footer { padding: 24px 20px; text-align: center; }
+        a { color: #6D28D9; }
+        footer a { display: inline-block; margin: 0 8px; padding: 8px 0; }
+    </style>
 </head>
 <body>
-  <h1>Notes and Reminders</h1>
-  <p>Keep your notes, checklists, and reminders organized.</p>
-  <p>Contact: ydeepsapps@gmail.com</p>
+    <header>
+        <svg viewBox="0 0 108 108" aria-hidden="true">
+            <rect width="108" height="108" fill="#102F49" />
+            <g fill="#FFFFFF">
+                <rect x="29" y="29" width="23" height="23" rx="6" />
+                <rect x="56" y="29" width="23" height="23" rx="6" />
+                <rect x="29" y="56" width="23" height="23" rx="6" />
+                <rect x="56" y="56" width="23" height="23" rx="6" />
+            </g>
+            <g fill="none" stroke-width="3.6" stroke-linecap="round">
+                <path d="M34.5 40.5h12 M40.5 34.5v12" stroke="#09835C" />
+                <path d="M61.5 40.5h12" stroke="#D74742" />
+                <path d="M36 63l9 9 M36 72l9-9" stroke="#2578D3" />
+                <path d="M61.5 67.5h12" stroke="#9953CC" />
+            </g>
+            <circle cx="67.5" cy="62" r="2" fill="#9953CC" />
+            <circle cx="67.5" cy="73" r="2" fill="#9953CC" />
+        </svg>
+        <h1>Math Drills</h1>
+        <p>An Android app that helps children practice addition, subtraction, multiplication, and division.</p>
+    </header>
+
+    <main>
+        <h2>What you can do</h2>
+        <div class="features">
+            <section class="card">
+                <h3>Drills</h3>
+                <p>Play a 1- or 2-minute round, or choose Continuous and keep going until your first mistake.</p>
+            </section>
+            <section class="card">
+                <h3>Flash cards</h3>
+                <p>Solve the problem, then tap to see the answer. Auto-play can turn the cards for you.</p>
+            </section>
+            <section class="card">
+                <h3>Your choice of problems</h3>
+                <p>Pick the operators and the numbers from 1 to 10. Turn on Advanced to go up to 15.</p>
+            </section>
+            <section class="card">
+                <h3>Missions</h3>
+                <p>Complete missions as you practice, and reveal new ones along the way.</p>
+            </section>
+            <section class="card">
+                <h3>High scores</h3>
+                <p>Save your best scores with a nickname and try to beat them.</p>
+            </section>
+            <section class="card">
+                <h3>Insights</h3>
+                <p>See which operators and numbers have the lowest accuracy or slowest answers, so you know what to practice next.</p>
+            </section>
+        </div>
+
+        <section class="card parents">
+            <h2>For parents and guardians</h2>
+            <ul>
+                <li>Drill results, missions, and high scores are saved on the device. Android backup may also store a copy.</li>
+                <li>The app shows ads from Google. We ask Google to treat all ad requests as child-directed, and ads are not personalized.</li>
+                <li>Math Drills requires Android 7.0 or later.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://ydeepsapps.github.io/privacy-policy.html">Privacy Policy</a>
+        <a href="https://ydeepsapps.github.io/terms-of-service.html">Terms of Service</a>
+        <a href="mailto:ydeepsapps@gmail.com">Contact us</a>
+    </footer>
 </body>
 </html>
